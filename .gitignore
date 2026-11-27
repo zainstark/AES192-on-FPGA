@@ -1,0 +1,40 @@
+# Generated outputs
+sims/
+reports/
+reports_*/
+
+# Liberty files (large, third-party license; download per README)
+lib/*.lib
+lib/*.lib.gz
+!lib/README.md
+
+# Simulation artifacts
+*.vvp
+*.vcd
+*.fst
+*.lxt
+*.wlf
+a.out
+
+# Yosys / synthesis scratch
+*.blif
+*.json.bak
+abc.history
+yosys.log
+*.stamp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OpenSTA / tool build trees (if cloned inside the project)
+OpenSTA/
+cudd*/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
